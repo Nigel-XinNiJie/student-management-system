@@ -11,6 +11,18 @@ Simple student management system developed using python
 - VS Code
 - Python 3
 
+## Menu
+
+## Add Student
+
+## Modify Student
+
+## Delete Student
+
+## Query Student Information
+
+## Exit System
+
 ## How to Run
 - Download or clone this repository
 - Open the project folder in VS Code
